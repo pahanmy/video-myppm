@@ -12,31 +12,31 @@
     .blob { position:absolute; width:720px; height:720px; border-radius:50%; }
     #blob1 { left:-260px; top:-160px; background:radial-gradient(circle,rgba(168,70,255,.55),rgba(168,70,255,0) 68%); }
     #blob2 { right:-300px; bottom:-120px; background:radial-gradient(circle,rgba(40,110,255,.55),rgba(40,110,255,0) 68%); }
-    #header { position:absolute; left:60px; right:60px; top:74px; height:150px; display:flex; align-items:center; gap:28px; z-index:3; }
+    #header { position:absolute; left:60px; right:60px; top:150px; height:150px; display:flex; align-items:center; gap:28px; z-index:3; }
     #header img { width:146px; height:146px; border-radius:50%; clip-path:circle(49.6%); }
     #header h2 { font-size:44px; line-height:1.12; font-weight:800; }
     .chip { display:inline-block; background:#FFD400; color:#14083a; font-weight:800; font-size:28px; padding:4px 22px; border-radius:40px; margin-bottom:8px; }
     .chip.big { font-size:44px; padding:10px 38px; margin:46px 0 26px; }
-    #track { position:absolute; left:162px; width:756px; top:232px; height:8px; border-radius:8px; background:rgba(255,255,255,.18); z-index:3; }
+    #track { position:absolute; left:182px; width:716px; top:306px; height:8px; border-radius:8px; background:rgba(255,255,255,.18); z-index:3; }
     #bar { width:100%; height:100%; border-radius:8px; background:linear-gradient(90deg,#b14cff,#FFD400); transform-origin:left center; }
-    #card { position:absolute; left:122px; top:248px; width:836px; height:1641px; border-radius:40px; overflow:hidden; background:#0b0522; z-index:2;
+    #card { position:absolute; left:142px; top:322px; width:796px; height:1562px; border-radius:40px; overflow:hidden; background:#0b0522; z-index:2;
             box-shadow:0 0 0 4px rgba(190,130,255,.75), 0 30px 80px rgba(0,0,0,.55), 0 0 60px rgba(150,70,255,.45); }
-    #zoom { position:absolute; left:0; top:0; width:836px; height:1641px; transform-origin:0 0; }
-    #base { position:absolute; left:0; top:0; width:836px; height:1641px; object-fit:fill; }
+    #zoom { position:absolute; left:0; top:0; width:796px; height:1562px; transform-origin:0 0; }
+    #base { position:absolute; left:0; top:0; width:796px; height:1562px; object-fit:fill; }
     .hl { position:absolute; }
     .ring { position:absolute; inset:0; border:7px solid #FFD400; border-radius:22px; box-shadow:0 0 28px 6px rgba(255,212,0,.6), inset 0 0 18px rgba(255,212,0,.45); }
-    .callout { position:absolute; left:0; right:0; top:276px; display:flex; justify-content:center; }
+    .callout { position:absolute; left:0; right:0; top:350px; display:flex; justify-content:center; }
     .pill { display:flex; align-items:center; gap:18px; background:#FFD400; color:#14083a; font-weight:800; font-size:40px; padding:18px 34px; border-radius:60px; max-width:960px; box-shadow:0 14px 40px rgba(0,0,0,.45); }
-    .cardwrap { position:absolute; left:0; right:0; top:310px; display:flex; justify-content:center; }
+    .cardwrap { position:absolute; left:0; right:0; top:390px; display:flex; justify-content:center; }
     .bigcard { width:740px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px; padding:40px 44px 46px; border-radius:46px; background:rgba(22,9,66,.94); border:4px solid #b14cff; box-shadow:0 30px 70px rgba(10,4,40,.45); }
     .bigcard .ico { width:148px; height:148px; border-radius:50%; background:#FFD400; display:flex; align-items:center; justify-content:center; margin-bottom:8px; }
     .bigcard small { font-size:32px; font-weight:700; letter-spacing:4px; color:#FFD400; }
     .bigcard b { font-size:56px; line-height:1.18; font-weight:800; }
     .capwrap { position:absolute; left:0; right:0; display:flex; justify-content:center; }
-    .cap { max-width:1000px; text-align:center; text-transform:uppercase; font-weight:800; font-size:52px; line-height:1.38; padding:14px 24px; border-radius:30px; background:rgba(14,6,44,.9); box-shadow:0 12px 36px rgba(0,0,0,.4); }
+    .cap { max-width:840px; text-align:center; text-transform:uppercase; font-weight:800; font-size:52px; line-height:1.38; padding:14px 24px; border-radius:30px; background:rgba(14,6,44,.9); box-shadow:0 12px 36px rgba(0,0,0,.4); }
     .w { display:inline-block; padding:0 10px; border-radius:12px; background-color:rgba(255,212,0,0); }
-    .fingerprint { position:absolute; left:122px; top:248px; width:836px; height:1641px; border-radius:40px; overflow:hidden; background:#0b0522; }
-    .fpin { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; }
+    .fingerprint { position:absolute; left:142px; top:322px; width:796px; height:1562px; border-radius:40px; overflow:hidden; background:#0b0522; }
+    .fpin { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; padding-bottom:420px; }
     .arc { fill:none; stroke:#b98bff; stroke-width:11; stroke-linecap:round; stroke-dasharray:100 120; stroke-dashoffset:110; }
     .fptext { font-size:44px; font-weight:700; }
     .fpok { height:130px; }
@@ -65,8 +65,8 @@
     <div id="track"><div id="bar"></div></div>
     <div id="card"><div id="zoom" data-layout-allow-overflow>
       <video id="base" src="assets/base.mp4" data-start="3.000" data-duration="53.233" muted playsinline></video>
-      <div id="hl11" class="clip hl" data-start="39.367" data-duration="2.000" style="left:67px;top:613px;width:701px;height:390px"><div class="ring"></div></div>
-      <div id="hl12" class="clip hl" data-start="41.533" data-duration="3.800" style="left:67px;top:1037px;width:701px;height:389px"><div class="ring"></div></div>
+      <div id="hl11" class="clip hl" data-start="39.367" data-duration="2.000" style="left:64px;top:584px;width:668px;height:371px"><div class="ring"></div></div>
+      <div id="hl12" class="clip hl" data-start="41.533" data-duration="3.800" style="left:64px;top:987px;width:668px;height:370px"><div class="ring"></div></div>
     </div></div>
       <div id="co12" class="clip callout" data-start="4.400" data-duration="3.300" style="z-index:6;" ><div class="pill"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#14083a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 100 18c2 0 2-1.500 1.500-2.500-.6-1.2.2-2.500 1.500-2.500H18a3 3 0 003-3c0-5.500-4-10-9-10z"/><path d="M7.5 11h.01M11 7h.01M16 8.5h.01"/></svg><span>4 pilihan design</span></div></div>
       <div id="co14" class="clip callout" data-start="27.867" data-duration="5.000" style="z-index:6;" ><div class="pill"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#14083a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg><span>2 mod pengesahan</span></div></div>
@@ -131,28 +131,28 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.set('#zoom',{scale:1.21,x:-87.8,y:-96.0},0);
-      tl.to('#zoom',Object.assign({scale:1.24,x:-100.3,y:-118.7},{duration:4.680,ease:'none'}),3.010);
-      tl.to('#zoom',Object.assign({scale:1.075,x:-31.3,y:-123.1},{duration:0.700,ease:'power2.inOut'}),7.700);
-      tl.to('#zoom',Object.assign({scale:1.105,x:-43.9,y:-172.3},{duration:3.980,ease:'none'}),8.410);
-      tl.to('#zoom',Object.assign({scale:1.3,x:-125.4,y:-492.3},{duration:0.700,ease:'power2.inOut'}),12.400);
-      tl.to('#zoom',Object.assign({scale:1.33,x:-137.9,y:-541.5},{duration:1.013,ease:'none'}),13.110);
-      tl.to('#zoom',Object.assign({scale:1.225,x:-94.1,y:0.0},{duration:0.700,ease:'power2.inOut'}),14.133);
-      tl.to('#zoom',Object.assign({scale:1.09,x:-37.6,y:-147.7},{duration:0.700,ease:'power2.inOut'}),15.033);
-      tl.to('#zoom',Object.assign({scale:1.12,x:-50.2,y:-196.9},{duration:5.280,ease:'none'}),15.743);
-      tl.to('#zoom',Object.assign({scale:1.165,x:-69.0,y:0.0},{duration:0.700,ease:'power2.inOut'}),21.033);
+    tl.set('#zoom',{scale:1.21,x:-83.6,y:-91.7},0);
+      tl.to('#zoom',Object.assign({scale:1.24,x:-95.5,y:-113.3},{duration:4.680,ease:'none'}),3.010);
+      tl.to('#zoom',Object.assign({scale:1.075,x:-29.8,y:-117.1},{duration:0.700,ease:'power2.inOut'}),7.700);
+      tl.to('#zoom',Object.assign({scale:1.105,x:-41.8,y:-164.0},{duration:3.980,ease:'none'}),8.410);
+      tl.to('#zoom',Object.assign({scale:1.3,x:-119.4,y:-468.6},{duration:0.700,ease:'power2.inOut'}),12.400);
+      tl.to('#zoom',Object.assign({scale:1.33,x:-131.3,y:-515.5},{duration:1.013,ease:'none'}),13.110);
+      tl.to('#zoom',Object.assign({scale:1.225,x:-89.6,y:0.0},{duration:0.700,ease:'power2.inOut'}),14.133);
+      tl.to('#zoom',Object.assign({scale:1.09,x:-35.8,y:-140.6},{duration:0.700,ease:'power2.inOut'}),15.033);
+      tl.to('#zoom',Object.assign({scale:1.12,x:-47.8,y:-187.4},{duration:5.280,ease:'none'}),15.743);
+      tl.to('#zoom',Object.assign({scale:1.165,x:-65.7,y:0.0},{duration:0.700,ease:'power2.inOut'}),21.033);
       tl.to('#zoom',Object.assign({scale:1.0,x:0.0,y:0.0},{duration:0.700,ease:'power2.inOut'}),21.733);
-      tl.to('#zoom',Object.assign({scale:1.03,x:-12.5,y:-24.7},{duration:2.413,ease:'none'}),22.443);
-      tl.to('#zoom',Object.assign({scale:1.09,x:-37.6,y:0.0},{duration:0.700,ease:'power2.inOut'}),24.867);
-      tl.to('#zoom',Object.assign({scale:1.12,x:-50.2,y:0.0},{duration:4.280,ease:'none'}),25.577);
+      tl.to('#zoom',Object.assign({scale:1.03,x:-11.9,y:-23.7},{duration:2.413,ease:'none'}),22.443);
+      tl.to('#zoom',Object.assign({scale:1.09,x:-35.8,y:0.0},{duration:0.700,ease:'power2.inOut'}),24.867);
+      tl.to('#zoom',Object.assign({scale:1.12,x:-47.8,y:0.0},{duration:4.280,ease:'none'}),25.577);
       tl.to('#zoom',Object.assign({scale:1.0,x:0.0,y:0.0},{duration:0.700,ease:'power2.inOut'}),29.867);
-      tl.to('#zoom',Object.assign({scale:1.03,x:-12.5,y:-24.7},{duration:5.980,ease:'none'}),30.577);
-      tl.to('#zoom',Object.assign({scale:1.21,x:-87.8,y:-155.4},{duration:0.700,ease:'power2.inOut'}),36.567);
-      tl.to('#zoom',Object.assign({scale:1.24,x:-100.3,y:-179.6},{duration:4.247,ease:'none'}),37.277);
-      tl.to('#zoom',Object.assign({scale:1.21,x:-87.8,y:-344.6},{duration:0.700,ease:'power2.inOut'}),41.533);
-      tl.to('#zoom',Object.assign({scale:1.24,x:-100.3,y:-393.8},{duration:5.080,ease:'none'}),42.243);
-      tl.to('#zoom',Object.assign({scale:1.045,x:-18.8,y:-37.0},{duration:0.700,ease:'power2.inOut'}),47.333);
-      tl.to('#zoom',Object.assign({scale:1.075,x:-31.3,y:-61.6},{duration:8.180,ease:'none'}),48.043);
+      tl.to('#zoom',Object.assign({scale:1.03,x:-11.9,y:-23.7},{duration:5.980,ease:'none'}),30.577);
+      tl.to('#zoom',Object.assign({scale:1.21,x:-83.6,y:-148.2},{duration:0.700,ease:'power2.inOut'}),36.567);
+      tl.to('#zoom',Object.assign({scale:1.24,x:-95.5,y:-171.3},{duration:4.247,ease:'none'}),37.277);
+      tl.to('#zoom',Object.assign({scale:1.21,x:-83.6,y:-328.0},{duration:0.700,ease:'power2.inOut'}),41.533);
+      tl.to('#zoom',Object.assign({scale:1.24,x:-95.5,y:-374.9},{duration:5.080,ease:'none'}),42.243);
+      tl.to('#zoom',Object.assign({scale:1.045,x:-17.9,y:-35.5},{duration:0.700,ease:'power2.inOut'}),47.333);
+      tl.to('#zoom',Object.assign({scale:1.075,x:-29.8,y:-58.9},{duration:8.180,ease:'none'}),48.043);
       tl.fromTo('#hl11 .ring',{scale:1.25,opacity:0},{scale:1,opacity:1,duration:.35,ease:'back.out(2)'},39.367);
       tl.to('#hl11 .ring',{scale:1.045,duration:.3,yoyo:true,repeat:3,ease:'sine.inOut'},39.767);
       tl.fromTo('#hl12 .ring',{scale:1.25,opacity:0},{scale:1,opacity:1,duration:.35,ease:'back.out(2)'},41.533);
