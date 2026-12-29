@@ -512,7 +512,7 @@ def build_html(n, part, tl, words, hook_words, intro, total):
     .cap {{ max-width:1000px; text-align:center; text-transform:uppercase; font-weight:800; font-size:52px; line-height:1.38; padding:14px 24px; border-radius:30px; background:rgba(14,6,44,.9); box-shadow:0 12px 36px rgba(0,0,0,.4); }}
     .w {{ display:inline-block; padding:0 10px; border-radius:12px; background-color:rgba(255,212,0,0); }}
     .fingerprint {{ position:absolute; left:{CARD_X}px; top:{CARD_Y}px; width:{CARD_W}px; height:{CARD_H}px; border-radius:40px; overflow:hidden; background:#0b0522; }}
-    .fpin {{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; }}
+    .fpin {{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; padding-bottom:420px; }}
     .arc {{ fill:none; stroke:#b98bff; stroke-width:11; stroke-linecap:round; stroke-dasharray:100 120; stroke-dashoffset:110; }}
     .fptext {{ font-size:44px; font-weight:700; }}
     .fpok {{ height:130px; }}
