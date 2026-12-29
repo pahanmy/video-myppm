@@ -15,15 +15,15 @@ SPF = SR // FPS
 # Crop buang status bar & nav bar Android (sumber 596x1280)
 CW, CH, CY = 596, 1170, 42
 # Kad skrin atas kanvas 1080x1920
-CARD_X, CARD_Y, CARD_W, CARD_H = 122, 248, 836, 1641
+CARD_X, CARD_Y, CARD_W, CARD_H = 142, 322, 796, 1562   # ruang atas untuk menu TikTok
 K = CARD_W / CW
 
 ZOOM_STRENGTH = 0.75   # 1.0 = zoom penuh ikut jadual ZOOMS
 
 # Julat kekal = indeks perkataan transkrip (inklusif). Yang tertinggal = ayat berulang / filler.
 PARTS = [
-    dict(title="Kenali MyPPM & Cara Log Masuk", hook=(316, 326), keep=[
-        (0, 25), (27, 47), (55, 66), (69, 79), (83, 101), (103, 113), (118, 129), (130, 146), (147, 165)]),
+    dict(title="Kenali MyPPM & Cara Log Masuk", hook=(321, 326), keep=[
+        (34, 47), (55, 66), (86, 101), (108, 113), (118, 129), (130, 146), (147, 165)]),
     dict(title="Paparan Baharu MyPPM", hook=(167, 171), keep=[
         (167, 178), (182, 182), (183, 203), (205, 233), (234, 246)]),
     dict(title="Isi Laporan Harian", hook=(364, 370), keep=[
@@ -488,12 +488,12 @@ def build_html(n, part, tl, words, hook_words, intro, total):
     .blob {{ position:absolute; width:720px; height:720px; border-radius:50%; }}
     #blob1 {{ left:-260px; top:-160px; background:radial-gradient(circle,rgba(168,70,255,.55),rgba(168,70,255,0) 68%); }}
     #blob2 {{ right:-300px; bottom:-120px; background:radial-gradient(circle,rgba(40,110,255,.55),rgba(40,110,255,0) 68%); }}
-    #header {{ position:absolute; left:60px; right:60px; top:74px; height:150px; display:flex; align-items:center; gap:28px; z-index:3; }}
+    #header {{ position:absolute; left:60px; right:60px; top:150px; height:150px; display:flex; align-items:center; gap:28px; z-index:3; }}
     #header img {{ width:146px; height:146px; border-radius:50%; clip-path:circle(49.6%); }}
     #header h2 {{ font-size:44px; line-height:1.12; font-weight:800; }}
     .chip {{ display:inline-block; background:#FFD400; color:#14083a; font-weight:800; font-size:28px; padding:4px 22px; border-radius:40px; margin-bottom:8px; }}
     .chip.big {{ font-size:44px; padding:10px 38px; margin:46px 0 26px; }}
-    #track {{ position:absolute; left:{CARD_X + 40}px; width:{CARD_W - 80}px; top:232px; height:8px; border-radius:8px; background:rgba(255,255,255,.18); z-index:3; }}
+    #track {{ position:absolute; left:{CARD_X + 40}px; width:{CARD_W - 80}px; top:306px; height:8px; border-radius:8px; background:rgba(255,255,255,.18); z-index:3; }}
     #bar {{ width:100%; height:100%; border-radius:8px; background:linear-gradient(90deg,#b14cff,#FFD400); transform-origin:left center; }}
     #card {{ position:absolute; left:{CARD_X}px; top:{CARD_Y}px; width:{CARD_W}px; height:{CARD_H}px; border-radius:40px; overflow:hidden; background:#0b0522; z-index:2;
             box-shadow:0 0 0 4px rgba(190,130,255,.75), 0 30px 80px rgba(0,0,0,.55), 0 0 60px rgba(150,70,255,.45); }}
@@ -501,15 +501,15 @@ def build_html(n, part, tl, words, hook_words, intro, total):
     #base {{ position:absolute; left:0; top:0; width:{CARD_W}px; height:{CARD_H}px; object-fit:fill; }}
     .hl {{ position:absolute; }}
     .ring {{ position:absolute; inset:0; border:7px solid #FFD400; border-radius:22px; box-shadow:0 0 28px 6px rgba(255,212,0,.6), inset 0 0 18px rgba(255,212,0,.45); }}
-    .callout {{ position:absolute; left:0; right:0; top:276px; display:flex; justify-content:center; }}
+    .callout {{ position:absolute; left:0; right:0; top:350px; display:flex; justify-content:center; }}
     .pill {{ display:flex; align-items:center; gap:18px; background:#FFD400; color:#14083a; font-weight:800; font-size:40px; padding:18px 34px; border-radius:60px; max-width:960px; box-shadow:0 14px 40px rgba(0,0,0,.45); }}
-    .cardwrap {{ position:absolute; left:0; right:0; top:310px; display:flex; justify-content:center; }}
+    .cardwrap {{ position:absolute; left:0; right:0; top:390px; display:flex; justify-content:center; }}
     .bigcard {{ width:740px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px; padding:40px 44px 46px; border-radius:46px; background:rgba(22,9,66,.94); border:4px solid #b14cff; box-shadow:0 30px 70px rgba(10,4,40,.45); }}
     .bigcard .ico {{ width:148px; height:148px; border-radius:50%; background:#FFD400; display:flex; align-items:center; justify-content:center; margin-bottom:8px; }}
     .bigcard small {{ font-size:32px; font-weight:700; letter-spacing:4px; color:#FFD400; }}
     .bigcard b {{ font-size:56px; line-height:1.18; font-weight:800; }}
     .capwrap {{ position:absolute; left:0; right:0; display:flex; justify-content:center; }}
-    .cap {{ max-width:1000px; text-align:center; text-transform:uppercase; font-weight:800; font-size:52px; line-height:1.38; padding:14px 24px; border-radius:30px; background:rgba(14,6,44,.9); box-shadow:0 12px 36px rgba(0,0,0,.4); }}
+    .cap {{ max-width:840px; text-align:center; text-transform:uppercase; font-weight:800; font-size:52px; line-height:1.38; padding:14px 24px; border-radius:30px; background:rgba(14,6,44,.9); box-shadow:0 12px 36px rgba(0,0,0,.4); }}
     .w {{ display:inline-block; padding:0 10px; border-radius:12px; background-color:rgba(255,212,0,0); }}
     .fingerprint {{ position:absolute; left:{CARD_X}px; top:{CARD_Y}px; width:{CARD_W}px; height:{CARD_H}px; border-radius:40px; overflow:hidden; background:#0b0522; }}
     .fpin {{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; padding-bottom:420px; }}
